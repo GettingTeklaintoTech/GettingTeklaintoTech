@@ -1,4 +1,4 @@
-# Hi, I'm Haile Tekla Jones 👋
+# Hi 👋
 
 I am an early career technology professional transitioning from customer facing, community and data work into **IT support, cloud infrastructure and cybersecurity**.
 
@@ -46,7 +46,7 @@ A developing portfolio of software-development exercises and projects covering P
 
 Before moving into technology, I worked in data and community facing roles. My experience includes investigating data inconsistencies, responding to information queries, maintaining accurate records, coordinating stakeholders and following complex issues through to resolution.
 
-I am bringing this foundation in **customer service, communication, problem-solving, organisation and attention to detail** into IT support and cloud infrastructure.
+I am bringing this foundation in **customer service, communication, problem solving, organisation and attention to detail** into IT support and cloud infrastructure.
 
 ## 🎯 Career direction
 
